@@ -1,0 +1,18 @@
+Inference Throughput Study Summary
+Generated (UTC): 2026-02-18T03:09:40
+Total runs: 48
+Successful runs: 48
+Failed runs: 0
+
+Model: small_cnn
+Best throughput: 4031.265 samples/s (batch=4, shape=3x64x64)
+Lowest mean latency: 0.417 ms (batch=1, shape=3x64x64)
+Largest input measured: shape=3x224x224 throughput=244.532 samples/s latency=4.089 ms
+Smallest input measured: shape=3x64x64 throughput=2395.536 samples/s latency=0.417 ms
+
+Model: tiny_transformer
+Best throughput: 37886.729 samples/s (batch=128, shape=32x128)
+Lowest mean latency: 0.177 ms (batch=1, shape=32x128)
+Largest input measured: shape=256x128 throughput=2784.696 samples/s latency=0.359 ms
+Smallest input measured: shape=32x128 throughput=5660.245 samples/s latency=0.177 ms
+
